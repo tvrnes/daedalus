@@ -1,0 +1,11 @@
+# Outputs: maps and lightcurves are hundreds of MB; they are not part of the code
+runs/
+*.npz
+*.csv
+*.png
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.DS_Store
