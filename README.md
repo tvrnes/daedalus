@@ -1,10 +1,9 @@
 # daedalus
 
-Microlensing magnification maps of a star that lies very close to the critical
+Microlensing magnification maps for a star that lies very close to the critical
 curve of a galaxy cluster, and lightcurves extracted from them. The default
 settings describe Icarus (MACS J1149 LS1, z_s = 1.49) behind MACS J1149
-(z_l = 0.544), observed by Kelly et al. (2018). The code is named after Daedalus, the father of Icarus in Greek mythology,
-who built the wings he flew with.
+(z_l = 0.544), observed by Kelly et al. (2018). The code is named after Daedalus, the father of Icarus in Greek mythology.
 
 ## What the code does
 
