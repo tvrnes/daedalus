@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "daedalus: microlensing magnification maps and lightcurves of highly magnified stars near cluster caustics"
+type: software
+version: 1.0.0
+date-released: 2026-12-17
+license: BSD-3-Clause
+repository-code: "https://github.com/tvrnes/daedalus"
+authors:
+  - given-names: Ángela
+    family-names: Turnes-Méndez
+    orcid: "https://orcid.org/0009-0000-0208-359X"
+    affiliation: "Institut de Ciències del Cosmos (ICCUB), Universitat de Barcelona"
+  - given-names: Jordi
+    family-names: Miralda-Escudé
+    orcid: "https://orcid.org/0000-0002-2316-8370"
+    affiliation: "Institut de Ciències del Cosmos (ICCUB), Universitat de Barcelona; ICREA"
+abstract: >-
+  Microlensing magnification maps of a highly magnified star near the critical
+  curve of a galaxy cluster, applied to Icarus (MACS J1149 LS1). The code places
+  intracluster stars and stellar remnants as point masses on top of a constant
+  convergence and shear, compensates their mean mass with a uniform rectangle of
+  negative convergence, maps a ray grid onto the source plane with inverse
+  polygon mapping, and extracts lightcurves along random straight paths for a
+  finite stellar disc.
+keywords:
+  - gravitational lensing
+  - microlensing
+  - caustics
+  - highly magnified stars
+  - galaxy clusters
