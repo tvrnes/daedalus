@@ -115,8 +115,8 @@ Amara 2018; Birrer et al. 2021).
 This work is supported by the Spanish grant PID2022-137268NB-C52, funded by
 MCIN/AEI/10.13039/501100011033/FEDER and ERDF/EU.
 
-## Authors and license
+## Author and license
 
-Ángela Turnes-Méndez and Jordi Miralda-Escudé, Institut de Ciències del Cosmos
-(ICCUB), Universitat de Barcelona. Released under the BSD 3-Clause license
-(see `LICENSE`).
+Ángela Turnes-Méndez, Institut de Ciències del Cosmos (ICCUB), Universitat de
+Barcelona, under the supervision of Jordi Miralda-Escudé (ICCUB, ICREA).
+Released under the BSD 3-Clause license (see `LICENSE`).
