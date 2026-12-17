@@ -11,10 +11,6 @@ authors:
     family-names: Turnes-Méndez
     orcid: "https://orcid.org/0009-0000-0208-359X"
     affiliation: "Institut de Ciències del Cosmos (ICCUB), Universitat de Barcelona"
-  - given-names: Jordi
-    family-names: Miralda-Escudé
-    orcid: "https://orcid.org/0000-0002-2316-8370"
-    affiliation: "Institut de Ciències del Cosmos (ICCUB), Universitat de Barcelona; ICREA"
 abstract: >-
   Microlensing magnification maps of a highly magnified star near the critical
   curve of a galaxy cluster, applied to Icarus (MACS J1149 LS1). The code places
